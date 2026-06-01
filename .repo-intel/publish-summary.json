@@ -1,0 +1,74 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/NewPipe",
+    "generatedAt":  "2026-06-01T06:05:50.5881881Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  9,
+    "totalBytes":  141272583,
+    "maps":  [
+                 {
+                     "name":  "backport-13298-to-release-0.28.4",
+                     "ref":  "refs/remotes/origin/backport-13298-to-release-0.28.4",
+                     "commit":  "8fa6f9670d36abaf16fd2f21ff8d92322bf714ab",
+                     "path":  ".repo-intel/branches/remote-origin/backport-13298-to-release-0-28-4__8fa6f9670d36/repo-map-full.json",
+                     "bytes":  16339919
+                 },
+                 {
+                     "name":  "dev",
+                     "ref":  "refs/remotes/origin/dev",
+                     "commit":  "515bb6e94de5652d3bead770b76e99312b1d4f2d",
+                     "path":  ".repo-intel/branches/remote-origin/dev__515bb6e94de5/repo-map-full.json",
+                     "bytes":  16366921
+                 },
+                 {
+                     "name":  "fix/peertube/tv-instance-selector",
+                     "ref":  "refs/remotes/origin/fix/peertube/tv-instance-selector",
+                     "commit":  "27b2d5de70adc54b5366cd3db59965c4403cc47a",
+                     "path":  ".repo-intel/branches/remote-origin/fix-peertube-tv-instance-selector__27b2d5de70ad/repo-map-full.json",
+                     "bytes":  12844495
+                 },
+                 {
+                     "name":  "frankenpipe",
+                     "ref":  "refs/remotes/origin/frankenpipe",
+                     "commit":  "6c3f31a721083db03793f5eee61d3770e70da2b3",
+                     "path":  ".repo-intel/branches/remote-origin/frankenpipe__6c3f31a72108/repo-map-full.json",
+                     "bytes":  14562892
+                 },
+                 {
+                     "name":  "getQuantity-inconsistency",
+                     "ref":  "refs/remotes/origin/getQuantity-inconsistency",
+                     "commit":  "e22b046326a13f1567d20a905289e3f645ff1676",
+                     "path":  ".repo-intel/branches/remote-origin/getquantity-inconsistency__e22b046326a1/repo-map-full.json",
+                     "bytes":  16333207
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "21b37b5fa4ddf625d14a4999aa2b8b8cac3550e9",
+                     "path":  ".repo-intel/branches/remote-origin/master__21b37b5fa4dd/repo-map-full.json",
+                     "bytes":  16381657
+                 },
+                 {
+                     "name":  "player-classes-kotlin-conversion",
+                     "ref":  "refs/remotes/origin/player-classes-kotlin-conversion",
+                     "commit":  "31ade7cd309b375d0c84b79206c366c422f729ec",
+                     "path":  ".repo-intel/branches/remote-origin/player-classes-kotlin-conversion__31ade7cd309b/repo-map-full.json",
+                     "bytes":  15757009
+                 },
+                 {
+                     "name":  "refactor",
+                     "ref":  "refs/remotes/origin/refactor",
+                     "commit":  "d0a0b4a54134dd53131838ff84d06ae63febf97a",
+                     "path":  ".repo-intel/branches/remote-origin/refactor__d0a0b4a54134/repo-map-full.json",
+                     "bytes":  16362916
+                 },
+                 {
+                     "name":  "revert-12781-feat/similar-youtube-client-screen-rotation",
+                     "ref":  "refs/remotes/origin/revert-12781-feat/similar-youtube-client-screen-rotation",
+                     "commit":  "49e95d95a15abb021db79ce6f7b0514dbe22e6b2",
+                     "path":  ".repo-intel/branches/remote-origin/revert-12781-feat-similar-youtube-client-screen-rotation__49e95d95a15a/repo-map-full.json",
+                     "bytes":  16292663
+                 }
+             ]
+}
